@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himalayan Mobile Guide</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eef6f9;
+}
+header {
+    background: #0a74da;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+}
+.menu {
+    padding: 20px;
+}
+button {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #0a74da;
+    color: white;
+}
+#content {
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>Himalayan Mobile Guide</header>
+
+<div class="menu">
+    <button onclick="showInfo('places')">🏔️ Places</button>
+    <button onclick="showInfo('hotels')">🏨 Hotels</button>
+    <button onclick="showInfo('transport')">🚕 Transport</button>
+    <button onclick="showInfo('emergency')">📞 Emergency</button>
+</div>
+
+<div id="content"></div>
+
+<script>
+function showInfo(type) {
+    let text = "";
+
+    if (type === "places") {
+        text = "Top Places: Kathmandu, Pokhara, Everest Base Camp.";
+    }
+    else if (type === "hotels") {
+        text = "Find hotels in major tourist areas.";
+    }
+    else if (type === "transport") {
+        text = "Use taxis, buses, or domestic flights.";
+    }
+    else if (type === "emergency") {
+        text = "Emergency Numbers: Police 100, Ambulance 102.";
+    }
+
+    document.getElementById("content").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
